@@ -17,7 +17,6 @@ def validar_montos(montos):
             validados.append(0.0)
     return validados
 
-
 def generar_reporte(montos):
     """TODO: total, cantidad, promedio, max, min"""
     return {"total": 0, "cantidad": 0, "promedio": 0, "max": 0, "min": 0}
